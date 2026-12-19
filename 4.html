@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4 — الصفحة الرابعة</title>
+  <script>
+    if (sessionStorage.getItem('page4_unlocked') !== 'true') {
+      window.location.replace('3.html');
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="1.css" />
+  <link rel="stylesheet" href="4.css" />
+</head>
+<body>
+
+  <div class="heart-bar">
+    <a href="1.html" class="heart-btn">
+      <span class="heart-icon">♥</span>
+      <span class="heart-label">1 — اللي بتحبه</span>
+    </a>
+    <a href="2.html" class="heart-btn">
+      <span class="heart-icon">♥</span>
+      <span class="heart-label">2 — الحلم والطموح</span>
+    </a>
+    <a href="3.html" class="heart-btn">
+      <span class="heart-icon">♥</span>
+      <span class="heart-label">3 — البوابة السرية</span>
+    </a>
+    <a href="4.html" class="heart-btn active-page">
+      <span class="heart-icon">♥</span>
+      <span class="heart-label">4 — الصفحة الرابعة</span>
+    </a>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <span class="hero-tag">✦ تم فتح الصفحة الرابعة</span>
+      <h1>مساحة هادئة ورسالة خاصة</h1>
+      <p>عبارات دعم لطيفة ومساحة لكتابة رسالة واحدة ثابتة.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="card" style="margin-bottom: 24px;">
+        <img src="3.jpeg" alt="" class="card-img" style="height: 240px;" />
+        <h3>ذكريات وتفاصيل</h3>
+        <p>بطاقة وتواريخ ليها مكانة خاصة وذكرى هادئة.</p>
+      </div>
+
+      <div class="phrases-grid">
+        <div class="phrase-card">"نفسك وراحتك ليهم قيمة كبيرة، واهتمامك بنفسك خطوة مهمة."</div>
+        <div class="phrase-card">"الكلام مع حد قريب وموثوق بيخفف كتير من اللي جواكِ."</div>
+        <div class="phrase-card">"مش لازم تشيلي كل حاجة لوحدك، في ناس حواليكي بتحب تطمن عليكي."</div>
+        <div class="phrase-card">"كل يوم بيعدي هو فرصة جديدة تهتمي فيها بصحتك وراحتك."</div>
+        <div class="phrase-card">"حلمك كبير ويستاهل خطوات ثابتة وصبر من غير استعجال."</div>
+        <div class="phrase-card">"سواء اخترتِ طريق الهندسة أو كلية الشرطة، إنتِ قادرة تبني مستقبلك خطوة بخطوة."</div>
+        <div class="phrase-card">"الاجتهاد المستمر بيقربك من أهدافك حتى لو الطريق محتاج وقت."</div>
+        <div class="phrase-card">"وسط زحمة الأيام، خدي وقتك مع الحاجات الهادية اللي بتحبها."</div>
+        <div class="phrase-card">"البحر بالليل والهدوء بيفكرونا إن بعد كل موجة في سكينة."</div>
+        <div class="phrase-card">"الأمان والاطمئنان بيبدأوا لما نسمح لناس موثوقة تساعدنا."</div>
+      </div>
+
+      <div class="writing-box">
+        <h3>رسالة إلى الباشمهندس سيف</h3>
+        <p class="writing-note">
+          الرسالة هنا بتتكتب مرة واحدة بس؛ بعد ما تضغطي "إرسال وحفظ" هتتثبت ومش هتتعدل تاني.
+        </p>
+
+        <textarea
+          id="messageToEngSeif"
+          placeholder="اكتبي هنا رسالة إلى الباشمهندس سيف..."
+          rows="5"
+        ></textarea>
+
+        <div class="writing-controls">
+          <button type="button" class="btn" id="sendOnceBtn">إرسال وحفظ (مرة واحدة فقط)</button>
+        </div>
+
+        <div id="seifMsgStatus" class="save-status"></div>
+
+        <div id="seifMsgPreviewBox" class="saved-display-box" style="display: none;">
+          <div class="saved-display-header">
+            <span>✦ تم إرسال وحفظ الرسالة إلى الباشمهندس سيف</span>
+            <span id="seifMsgTime" class="saved-time"></span>
+          </div>
+          <div id="seifMsgPreview" class="saved-text-preview"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <audio id="bgMusic" src="444(1).mp3" loop></audio>
+  <button type="button" id="musicToggleBtn" class="music-btn">تشغيل الموسيقى</button>
+
+  <script src="1.js"></script>
+  <script src="4.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3 — البوابة السرية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="1.css" />
+  <link rel="stylesheet" href="3.css" />
+</head>
+<body>
+
+  <div class="heart-bar">
+    <a href="1.html" class="heart-btn">
+      <span class="heart-icon">♥</span>
+      <span class="heart-label">1 — اللي بتحبه</span>
+    </a>
+    <a href="2.html" class="heart-btn">
+      <span class="heart-icon">♥</span>
+      <span class="heart-label">2 — الحلم والطموح</span>
+    </a>
+    <a href="3.html" class="heart-btn active-page">
+      <span class="heart-icon">♥</span>
+      <span class="heart-label">3 — البوابة السرية</span>
+    </a>
+  </div>
+
+  <main class="container">
+    <div class="lock-box">
+      <span class="hero-tag">✦ مفتاح الصفحة الرابعة</span>
+      <h2>اكتبي الكلمة السرية للدخول</h2>
+      <p>الصفحة الرابعة مقفولة، ومش هتفتح غير لما تكتبي الكلمة السرية صح.</p>
+
+      <input
+        type="text"
+        id="secretCodeInput"
+        class="secret-input"
+        placeholder="اكتبي الكلمة السرية هنا..."
+        autocomplete="off"
+      />
+
+      <div style="margin-top: 16px;">
+        <button type="button" class="btn" id="unlockBtn">افتح الصفحة الرابعة</button>
+      </div>
+
+      <div id="lockMessage" class="save-status"></div>
+    </div>
+  </main>
+
+  <audio id="bgMusic" src="444(1).mp3" loop></audio>
+  <button type="button" id="musicToggleBtn" class="music-btn">تشغيل الموسيقى</button>
+
+  <script src="1.js"></script>
+  <script src="3.js"></script>
+</body>
+</html>

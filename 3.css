@@ -1,0 +1,37 @@
+.lock-box {
+  max-width: 480px;
+  margin: 70px auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 34px 26px;
+  text-align: center;
+}
+
+.lock-box h2 {
+  color: var(--gold-soft);
+  margin-bottom: 10px;
+}
+
+.lock-box p {
+  color: var(--text-muted);
+  margin-bottom: 20px;
+  font-size: 0.96rem;
+}
+
+.secret-input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  font-family: 'Cairo', sans-serif;
+  font-size: 1rem;
+  text-align: center;
+  outline: none;
+}
+
+.secret-input:focus {
+  border-color: var(--gold);
+}
